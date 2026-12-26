@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import ThemeToggle from "@/components/ThemeToggle";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "HomiTheCodi",
+  },
+};
 
 export default function Home() {
   return (

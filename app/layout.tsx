@@ -15,7 +15,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HomiTheCodi",
+  title: {
+    default: "HomiTheCodi",
+    template: "HomiTheCodi | %s",
+  },
   description: "HomiTheCodi Personal Website",
 };
 
