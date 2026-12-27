@@ -14,10 +14,10 @@ const palettes = [
 type Palette = (typeof palettes)[number]["value"];
 
 const getPalette = () => {
-  return localStorage.getItem("palette") || "blue";
+  return localStorage.getItem("palette") || "orange";
 };
 
-const getServerPalette = () => "blue";
+const getServerPalette = () => "orange";
 
 const subscribe = (callback: () => void) => {
   window.addEventListener("palette-change", callback);
