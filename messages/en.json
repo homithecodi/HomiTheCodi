@@ -1,0 +1,30 @@
+{
+  "LightDark": {
+    "light": "Light Mode",
+    "dark": "Dark Mode"
+  },
+  "Navbar": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "resume": "Resume",
+    "contact": "Contact",
+    "skills": "Skills"
+  },
+  "HomePage": {
+    "title": "Building ideas into experiences",
+    "description": "Software developer, game developer, and computer engineer."
+  },
+  "Projects": {
+    "title": "My Projects",
+    "description": "Here is the list of my projects"
+  },
+  "Skills": {
+    "title": "My Skills",
+    "description": "Here is a list of all my skills"
+  },
+  "About": {
+    "title": "About Me",
+    "description": "Everything about me!"
+  }
+}

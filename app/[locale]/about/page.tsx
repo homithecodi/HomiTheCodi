@@ -1,15 +1,20 @@
+import { getTranslations } from "next-intl/server";
+
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Projects",
+  title: "About",
 };
 
-export default function Projects() {
+export default async function About() {
+  const t = await getTranslations("About");
+
   return (
     <main className="min-h-screen bg-white text-gray-900 dark:bg-gray-950 dark:text-white">
       <h1 className="text-3xl font-bold" style={{ color: "var(--accent)" }}>
-        Projects Page
+        {t("title")}
       </h1>
+      <p>{t("description")}</p>
     </main>
   );
 }

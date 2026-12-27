@@ -1,8 +1,12 @@
+import { getTranslations } from "next-intl/server";
 import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
 import PaletteSwitcher from "./PaletteSwitcher";
+import LanguageSwitcher from "./LanguageSwitcher";
 
-export default function Navbar() {
+export default async function Navbar() {
+  const t = await getTranslations("Navbar");
+
   return (
     <nav className="flex items-center justify-between bg-white px-8 py-4 text-gray-900 dark:bg-gray-950 dark:text-white border-b-4 border-b-(--accent)">
       <Link
@@ -15,16 +19,20 @@ export default function Navbar() {
       <div className="flex justify-center items-center gap-4">
         <div className="flex gap-6">
           <Link className="hover:text-(--accent)" href="/">
-            Home
+            {t("home")}
           </Link>
           <Link className="hover:text-(--accent)" href="/projects">
-            Projects
+            {t("projects")}
+          </Link>
+          <Link className="hover:text-(--accent)" href="/skills">
+            {t("skills")}
           </Link>
           <Link className="hover:text-(--accent)" href="/about">
-            About
+            {t("about")}
           </Link>
         </div>
 
+        <LanguageSwitcher />
         <PaletteSwitcher />
         <ThemeToggle />
       </div>
