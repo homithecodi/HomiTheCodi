@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ThemeToggle from "./ThemeToggle";
+import PaletteSwitcher from "./PaletteSwitcher";
 
 export default function Navbar() {
   return (
@@ -10,6 +11,7 @@ export default function Navbar() {
         <Link href="/about">About</Link>
       </div>
 
+      <PaletteSwitcher />
       <ThemeToggle />
     </nav>
   );

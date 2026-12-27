@@ -5,6 +5,31 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --accent: #3979e8;
+}
+
+:root[data-palette="blue"] {
+  --accent: #3979e8;
+}
+
+:root[data-palette="purple"] {
+  --accent: #9061db;
+}
+
+:root[data-palette="orange"] {
+  --accent: #ed873c;
+}
+
+:root[data-palette="green"] {
+  --accent: #239b73;
+}
+
+:root[data-palette="rose"] {
+  --accent: #dc6685;
+}
+
+:root[data-palette="cyan"] {
+  --accent: #16a9c5;
 }
 
 @theme inline {
