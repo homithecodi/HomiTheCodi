@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 const palettes = [
   { name: "Blue", value: "blue", color: "#3979e8" },
@@ -28,6 +28,8 @@ const subscribe = (callback: () => void) => {
 };
 
 export default function PaletteSwitcher() {
+  const [isOpen, setIsOpen] = useState(false);
+
   const selectedPalette = useSyncExternalStore(
     subscribe,
     getPalette,
@@ -40,27 +42,71 @@ export default function PaletteSwitcher() {
 
   function changePalette(palette: Palette) {
     localStorage.setItem("palette", palette);
-
     window.dispatchEvent(new Event("palette-change"));
   }
 
   return (
-    <div className="flex items-center gap-3">
-      {palettes.map((palette) => (
-        <button
-          key={palette.value}
-          onClick={() => changePalette(palette.value)}
-          title={palette.name}
-          aria-label={`Select ${palette.name} palette`}
-          aria-pressed={selectedPalette === palette.value}
-          className={`h-8 w-8 rounded-full border-2 transition-transform hover:scale-110 ${
-            selectedPalette === palette.value
-              ? "border-gray-900 dark:border-white scale-110"
-              : "border-transparent"
-          }`}
-          style={{ backgroundColor: palette.color }}
-        />
-      ))}
+    <div className="relative">
+      {/* Toggle button */}
+      <button
+        onClick={() => setIsOpen(!isOpen)}
+        aria-label="Choose theme color"
+        aria-expanded={isOpen}
+        className="flex h-10 w-10 items-center justify-center rounded-lg
+                text-gray-800 transition
+                   hover:bg-gray-200
+                   dark:bg-gray-800 dark:text-white
+                   "
+        style={{ backgroundColor: "var(--accent)" }}
+      >
+        🎨
+      </button>
+
+      {/* Color options */}
+      {isOpen && (
+        <div
+          className="absolute right-0 top-12 z-50 flex items-center gap-2
+                     rounded-xl border border-gray-200 bg-white p-3 shadow-lg
+                     dark:border-gray-700 dark:bg-gray-900"
+        >
+          {palettes.map((palette) => (
+            <button
+              key={palette.value}
+              onClick={() => changePalette(palette.value)}
+              title={palette.name}
+              aria-label={`Select ${palette.name} palette`}
+              aria-pressed={selectedPalette === palette.value}
+              className={`h-7 w-7 rounded-full border-2 transition
+                hover:scale-110 ${
+                  selectedPalette === palette.value
+                    ? "border-gray-900 dark:border-white scale-110"
+                    : "border-transparent"
+                }`}
+              style={{ backgroundColor: palette.color }}
+            />
+          ))}
+        </div>
+      )}
     </div>
   );
+
+  //   return (
+  //     <div className="flex items-center gap-3">
+  //       {palettes.map((palette) => (
+  //         <button
+  //           key={palette.value}
+  //           onClick={() => changePalette(palette.value)}
+  //           title={palette.name}
+  //           aria-label={`Select ${palette.name} palette`}
+  //           aria-pressed={selectedPalette === palette.value}
+  //           className={`h-8 w-8 rounded-full border-2 transition-transform hover:scale-110 ${
+  //             selectedPalette === palette.value
+  //               ? "border-gray-900 dark:border-white scale-110"
+  //               : "border-transparent"
+  //           }`}
+  //           style={{ backgroundColor: palette.color }}
+  //         />
+  //       ))}
+  //     </div>
+  //   );
 }
