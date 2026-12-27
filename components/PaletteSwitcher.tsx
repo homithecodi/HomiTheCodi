@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 const palettes = [
   { name: "Blue", value: "blue", color: "#3979e8" },
@@ -14,7 +14,7 @@ const palettes = [
 type Palette = (typeof palettes)[number]["value"];
 
 const getPalette = () => {
-  return document.documentElement.dataset.palette || "blue";
+  return localStorage.getItem("palette") || "blue";
 };
 
 const getServerPalette = () => "blue";
@@ -34,8 +34,11 @@ export default function PaletteSwitcher() {
     getServerPalette,
   );
 
+  useEffect(() => {
+    document.documentElement.dataset.palette = selectedPalette;
+  }, [selectedPalette]);
+
   function changePalette(palette: Palette) {
-    document.documentElement.dataset.palette = palette;
     localStorage.setItem("palette", palette);
 
     window.dispatchEvent(new Event("palette-change"));
