@@ -1,6 +1,6 @@
 # Hi, I'm HomiTheCodi 👋
 
-I'm a **PhD student in Computer Engineering (Computer Networks)** from Islamic Azad University of North Tehran Branch, with a passion for software engineering, game development, and technology.
+I'm a **PhD student in Computer Engineering (Computer Networks)** from **Islamic Azad University of North Tehran Branch**, with a passion for software engineering, game development, and technology.
 
 I enjoy exploring ideas, solving technical challenges, and turning concepts into functional projects. My interests span both software development and interactive experiences, with a particular focus on building creative and meaningful applications.
 
