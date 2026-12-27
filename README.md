@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hi, I'm HomiTheCodi 👋
 
-## Getting Started
+I'm a **PhD student in Computer Engineering (Computer Networks)** from Islamic Azad University of North Tehran Branch, with a passion for software engineering, game development, and technology.
 
-First, run the development server:
+I enjoy exploring ideas, solving technical challenges, and turning concepts into functional projects. My interests span both software development and interactive experiences, with a particular focus on building creative and meaningful applications.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 💻 Technologies & Tools
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Frontend Development:** React, Next.js, JavaScript, TypeScript
+- **Game Development:** Godot, GDScript
+- **3D Modeling:** Blender
+- **Development Tools:** Git, GitHub
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🚀 Areas of Interest
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Software Engineering
+- Game Development & Game Design
+- Artificial Intelligence
+- Computer Networks
+- Interactive Applications
 
-## Learn More
+### 🔭 Currently
 
-To learn more about Next.js, take a look at the following resources:
+- Pursuing a PhD in Computer Engineering, specializing in Computer Networks.
+- Developing personal software and game projects.
+- Exploring new technologies and improving my development skills.
+- Working toward creating original and engaging interactive experiences.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Always learning. Always building.**
