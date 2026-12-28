@@ -1,21 +1,17 @@
 import { getTranslations } from "next-intl/server";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import ThemeToggle from "./ThemeToggle";
 import PaletteSwitcher from "./PaletteSwitcher";
 import LanguageSwitcher from "./LanguageSwitcher";
+import Logo from "./Logo";
 
 export default async function Navbar() {
   const t = await getTranslations("Navbar");
 
   return (
     <nav className="flex items-center justify-between bg-white px-8 py-4 text-gray-900 dark:bg-gray-950 dark:text-white border-b-4 border-b-(--accent)">
-      <Link
-        href="/"
-        className="font-bold cursor-pointer"
-        style={{ color: "var(--accent)" }}
-      >
-        HomiTheCodi
-      </Link>
+      <Logo />
+
       <div className="flex justify-center items-center gap-4">
         <div className="flex gap-6">
           <Link className="hover:text-(--accent)" href="/">
