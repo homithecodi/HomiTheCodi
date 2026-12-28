@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { Palette } from "lucide-react";
 
 const palettes = [
   { name: "Blue", value: "blue", color: "#3979e8" },
@@ -59,7 +60,7 @@ export default function PaletteSwitcher() {
                    "
         style={{ backgroundColor: "var(--accent)" }}
       >
-        🎨
+        <Palette size={20} />
       </button>
 
       {/* Color options */}
