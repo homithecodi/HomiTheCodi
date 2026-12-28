@@ -17,7 +17,7 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="rounded-lg bg-gray-200 px-4 py-2 text-gray-900 dark:bg-gray-800 dark:text-white"
+      className="rounded-lg bg-gray-200 px-4 py-2 text-gray-900 dark:bg-gray-800 dark:text-white cursor-pointer"
     >
       {theme === "dark" ? "☀️" + t("light") : "🌙" + t("dark")}
     </button>
