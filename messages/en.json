@@ -28,8 +28,36 @@
     "title": "My Skills",
     "description": "Here is a list of all my skills"
   },
-  "About": {
-    "title": "About Me",
-    "description": "Everything about me!"
+  "AboutPage": {
+    "eyebrow": "Get to know me",
+    "hero": {
+      "title": "More than just a developer.",
+      "description": "A computer engineer with a passion for software development, game creation, and exploring the possibilities of technology.",
+      "link": "Discover my story"
+    },
+    "introduction": {
+      "eyebrow": "Introduction",
+      "title": "A little about me",
+      "description": "I enjoy exploring ideas, solving technical challenges, and turning concepts into functional projects. My interests span software engineering, game development, artificial intelligence, and computer networks."
+    },
+    "education": {
+      "eyebrow": "Education",
+      "title": "Academic journey",
+      "degree": "PhD in Computer Engineering",
+      "field": "Computer Networks",
+      "status": "Currently pursuing"
+    },
+    "interests": {
+      "eyebrow": "Interests",
+      "title": "What drives me",
+      "software": "Software Engineering",
+      "games": "Game Development",
+      "ai": "Artificial Intelligence",
+      "networks": "Computer Networks"
+    },
+    "philosophy": {
+      "title": "Always learning. Always building.",
+      "description": "I believe in continuous learning, experimentation, and building things that challenge what I already know."
+    }
   }
 }
