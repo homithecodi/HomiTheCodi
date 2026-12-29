@@ -145,7 +145,7 @@ export default async function HomePage() {
           </div>
 
           <div className="gap-6 grid md:grid-cols-2 mt-12">
-            <ProjectCard
+            {/* <ProjectCard
               category={t("projects.project1.category")}
               name={t("projects.project1.title")}
               year={t("projects.project1.year")}
@@ -153,14 +153,24 @@ export default async function HomePage() {
               gradient="linear-gradient(135deg, #3979e8, #16a9c5)"
               newtab={false}
               linkToOpen="/projects"
+            /> */}
+            <ProjectCard
+              category={t("projects.project1.category")}
+              name={t("projects.project1.title")}
+              year={t("projects.project1.year")}
+              description={t("projects.project1.description")}
+              imageSrc={"/images/projects/project_music_cherry.png"}
+              imageAlt="Music Cherry cover image"
+              newtab={true}
+              linkToOpen="https://homithecodi.github.io/music_cherry/"
             />
             <ProjectCard
               category={t("projects.project2.category")}
               name={t("projects.project2.title")}
               year={t("projects.project2.year")}
               description={t("projects.project2.description")}
-              imageSrc={"/images/projects/project_2048.jpg"}
-              imageAlt={"Next2048 cover image"}
+              imageSrc={"/images/projects/project_2048.png"}
+              imageAlt="Next2048 cover image"
               newtab={true}
               linkToOpen="https://homithecodi.github.io/next2048/"
             />

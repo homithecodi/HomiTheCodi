@@ -34,16 +34,16 @@
       "description": "A collection of software projects and interactive experiences I've worked on.",
       "viewAll": "View all projects",
       "project1": {
-        "category": "game",
-        "title": "Project Vanguard",
-        "year": "2026 - Present",
-        "description": "A secret game project!"
+        "category": "software",
+        "title": "Music Cherry",
+        "year": "2026",
+        "description": "Your music, your vibe. A sleek and interactive music player built with Next.js, designed to make every listening session a little more enjoyable!"
       },
       "project2": {
         "category": "game",
-        "title": "Next2048",
+        "title": "Next 2048",
         "year": "2026",
-        "description": "A 2048 game powered by Next.JS."
+        "description": "A modern twist on the classic 2048 puzzle, built with Next.js. Slide, merge, strategize, and challenge yourself to reach the ultimate tile!"
       }
     },
     "about": {
@@ -78,6 +78,7 @@
   },
 
   "ProjectCard": {
+    "click": "Click to Open",
     "categories": {
       "game": "Game Development",
       "software": "Software Development"
