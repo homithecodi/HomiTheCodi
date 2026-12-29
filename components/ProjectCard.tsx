@@ -68,7 +68,10 @@ export default async function ProjectCard({
           )}
 
           {/* Category */}
-          <span className="top-4 left-4 absolute flex justify-center items-center gap-2 bg-black/25 backdrop-blur-md px-3 py-1.5 border border-white/20 rounded-full font-medium text-white text-xs">
+          <span
+            dir="ltr"
+            className="top-4 left-4 absolute flex justify-center items-center gap-2 bg-black/25 backdrop-blur-md px-3 py-1.5 border border-white/20 rounded-full font-medium text-white text-xs"
+          >
             {category === "game" ? <Gamepad2 /> : <Code2 />}
             {t(`categories.${category}`)}
           </span>
@@ -88,7 +91,7 @@ export default async function ProjectCard({
 
             <div className="flex justify-center items-start gap-2">
               <span className="text-sm  text-(--accent) opacity-0 group-hover:opacity-100 transition duration-300">
-                Click to open
+                {t("click")}
               </span>
               <ArrowUpRight
                 size={20}
