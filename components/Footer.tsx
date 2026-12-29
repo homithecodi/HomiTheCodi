@@ -11,16 +11,17 @@ export default async function Footer() {
   const navigation = [
     { label: t("links.home"), href: "/" },
     { label: t("links.projects"), href: "/projects" },
-    { label: t("links.about"), href: "/about" },
-    { label: t("links.resume"), href: "/resume" },
+    { label: t("links.skills"), href: "/skills" },
     { label: t("links.contact"), href: "/contact" },
+    { label: t("links.resume"), href: "/resume" },
+    { label: t("links.about"), href: "/about" },
   ];
 
   return (
     <footer className="border-t border-(--foreground)/10 mt-24">
-      <div className="max-w-6xl mx-auto px-6 pt-16 pb-8">
+      <div className="mx-auto px-6 pt-16 pb-8 max-w-6xl">
         {/* Main footer */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="gap-12 grid grid-cols-1 md:grid-cols-3">
           {/* Brand */}
           <div className="space-y-4">
             <Logo />
@@ -32,14 +33,14 @@ export default async function Footer() {
 
           {/* Navigation */}
           <div>
-            <h3 className="font-semibold mb-5">{t("navigation")}</h3>
+            <h3 className="mb-5 font-semibold">{t("navigation")}</h3>
 
             <ul className="space-y-3">
               {navigation.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm text-[var(--foreground)]/60 hover:text-[var(--accent)] transition-colors"
+                    className="text-[var(--foreground)]/60 hover:text-[var(--accent)] text-sm transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -50,7 +51,7 @@ export default async function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="font-semibold mb-5">{t("connect")}</h3>
+            <h3 className="mb-5 font-semibold">{t("connect")}</h3>
 
             <p className="text-sm text-(--foreground)/60 leading-relaxed">
               {t("connectDescription")}

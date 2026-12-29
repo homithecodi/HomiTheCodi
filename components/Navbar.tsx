@@ -23,6 +23,9 @@ export default async function Navbar() {
           <Link className="hover:text-(--accent)" href="/skills">
             {t("skills")}
           </Link>
+          <Link className="hover:text-(--accent)" href="/contact">
+            {t("contact")}
+          </Link>
           <Link className="hover:text-(--accent)" href="/about">
             {t("about")}
           </Link>
