@@ -6,7 +6,7 @@ import Logo from "./Logo";
 
 export default async function Footer() {
   const t = await getTranslations("Footer");
-  const year = new Date().getFullYear();
+  const year: string = "2026";
 
   const navigation = [
     { label: t("links.home"), href: "/" },
