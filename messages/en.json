@@ -3,6 +3,7 @@
     "light": "Light Mode",
     "dark": "Dark Mode"
   },
+
   "Navbar": {
     "home": "Home",
     "projects": "Projects",
@@ -11,23 +12,83 @@
     "contact": "Contact",
     "skills": "Skills"
   },
+
   "NotFoundPage": {
     "title": "Page Not Found",
     "description": "Oops! The page you're looking for doesn't exist or may have been moved.",
     "button": "Back to Home"
   },
+
   "HomePage": {
-    "title": "Building ideas into experiences",
-    "description": "Software developer, game developer, and computer engineer."
+    "hero": {
+      "badge": "Welcome to my corner of the internet",
+      "greeting": "Hello, I'm",
+      "title": "Computer Engineer · Developer · Creator",
+      "description": "I explore ideas, solve technical challenges, and build things that bring technology and creativity together.",
+      "projectsButton": "Explore my work",
+      "aboutButton": "More about me"
+    },
+    "projects": {
+      "eyebrow": "Selected work",
+      "title": "Things I've been building.",
+      "description": "A collection of software projects and interactive experiences I've worked on.",
+      "viewAll": "View all projects",
+      "project1": {
+        "category": "game",
+        "title": "Project Vanguard",
+        "year": "2026 - Present",
+        "description": "A secret game project!"
+      },
+      "project2": {
+        "category": "game",
+        "title": "Next2048",
+        "year": "2026",
+        "description": "A 2048 game powered by Next.JS."
+      }
+    },
+    "about": {
+      "eyebrow": "A little introduction",
+      "title": "Curiosity leads to creation.",
+      "description": "I'm a computer engineering PhD student with interests in software engineering, game development, artificial intelligence, and computer networks. I enjoy learning new things and turning ideas into real projects.",
+      "button": "Get to know me",
+      "educationTitle": "Academic background",
+      "educationField": "Computer Networks",
+      "degree": "PhD in Computer Engineering",
+      "status": "Currently pursuing"
+    },
+    "expertise": {
+      "eyebrow": "What I explore",
+      "title": "Areas of interest",
+      "software": "Software Engineering",
+      "games": "Game Development",
+      "ai": "Artificial Intelligence",
+      "networks": "Computer Networks"
+    },
+    "contact": {
+      "eyebrow": "Have something in mind?",
+      "title": "Let's create something meaningful.",
+      "description": "Have an interesting idea, a question, or an opportunity to collaborate? I'd be happy to hear from you.",
+      "button": "Get in touch"
+    }
   },
+
   "Projects": {
     "title": "My Projects",
     "description": "Here is the list of my projects"
   },
+
+  "ProjectCard": {
+    "categories": {
+      "game": "Game Development",
+      "software": "Software Development"
+    }
+  },
+
   "Skills": {
     "title": "My Skills",
     "description": "Here is a list of all my skills"
   },
+
   "AboutPage": {
     "eyebrow": "Get to know me",
     "hero": {
