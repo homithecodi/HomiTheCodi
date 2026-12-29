@@ -27,14 +27,14 @@ export default async function AboutPage() {
   return (
     <main className="min-h-screen">
       {/* Hero */}
-      <section className="max-w-6xl mx-auto px-6 pt-24 pb-20">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+      <section className="mx-auto px-6 pt-24 pb-20 max-w-6xl">
+        <div className="items-center gap-12 grid md:grid-cols-2">
           <div>
             <p className="text-sm font-semibold tracking-widest text-(--accent) uppercase mb-5">
               {t("eyebrow")}
             </p>
 
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-tight">
+            <h1 className="font-bold text-5xl md:text-7xl leading-tight tracking-tight">
               {t("hero.title")}
             </h1>
 
@@ -52,16 +52,16 @@ export default async function AboutPage() {
           </div>
 
           {/* Abstract visual */}
-          <div className="relative flex items-center justify-center min-h-[320px] md:min-h-[420px]">
+          <div className="relative flex justify-center items-center min-h-[320px] md:min-h-[420px]">
             <div className="absolute w-64 h-64 md:w-80 md:h-80 rounded-full bg-(--accent)/10 blur-3xl" />
 
-            <div className="relative w-56 h-56 md:w-72 md:h-72 hover:-translate-y-4 transition duration-200">
+            <div className="relative w-56 md:w-72 h-56 md:h-72 transition hover:-translate-y-4 duration-200">
               <div className="absolute inset-0 rounded-[35%] rotate-12 bg-linear-to-br from-(--accent) to-(--accent)/20 shadow-2xl" />
 
-              <div className="absolute inset-8 rounded-[30%] -rotate-12 border border-white/40 bg-white/10 backdrop-blur-md" />
+              <div className="absolute inset-8 bg-white/10 backdrop-blur-md border border-white/40 rounded-[30%] -rotate-12" />
 
-              <div className="absolute inset-0 flex items-center justify-center">
-                <Lightbulb size={88} strokeWidth={1} className="text-white" />
+              <div className="absolute inset-0 flex justify-center items-center">
+                <Lightbulb size={88} strokeWidth={2} className="text-white" />
               </div>
             </div>
 
@@ -73,12 +73,12 @@ export default async function AboutPage() {
 
       {/* Introduction */}
       <section id="introduction" className="border-t border-(--foreground)/10">
-        <div className="max-w-6xl mx-auto px-6 py-20">
+        <div className="mx-auto px-6 py-20 max-w-6xl">
           <p className="text-sm font-semibold tracking-widest text-(--accent) uppercase">
             01 — {t("introduction.eyebrow")}
           </p>
 
-          <h2 className="text-3xl md:text-4xl font-bold mt-5">
+          <h2 className="mt-5 font-bold text-3xl md:text-4xl">
             {t("introduction.title")}
           </h2>
 
@@ -90,19 +90,19 @@ export default async function AboutPage() {
 
       {/* Education */}
       <section className="border-t border-(--foreground)/10">
-        <div className="max-w-6xl mx-auto px-6 py-20">
+        <div className="mx-auto px-6 py-20 max-w-6xl">
           <p className="text-sm font-semibold tracking-widest text-(--accent) uppercase">
             02 — {t("education.eyebrow")}
           </p>
 
-          <h2 className="text-3xl md:text-4xl font-bold mt-5">
+          <h2 className="mt-5 font-bold text-3xl md:text-4xl">
             {t("education.title")}
           </h2>
 
           <div className="mt-10 max-w-2xl border-l-2 border-(--accent)/40 pl-7 space-y-3">
             <GraduationCap size={28} className="text-(--accent)" />
 
-            <h3 className="text-xl font-semibold">{t("education.degree")}</h3>
+            <h3 className="font-semibold text-xl">{t("education.degree")}</h3>
 
             <p className="text-(--foreground)/65">{t("education.field")}</p>
 
@@ -113,16 +113,16 @@ export default async function AboutPage() {
 
       {/* Interests */}
       <section className="border-t border-(--foreground)/10">
-        <div className="max-w-6xl mx-auto px-6 py-20">
+        <div className="mx-auto px-6 py-20 max-w-6xl">
           <p className="text-sm font-semibold tracking-widest text-(--accent) uppercase">
             03 — {t("interests.eyebrow")}
           </p>
 
-          <h2 className="text-3xl md:text-4xl font-bold mt-5">
+          <h2 className="mt-5 font-bold text-3xl md:text-4xl">
             {t("interests.title")}
           </h2>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+          <div className="gap-4 grid sm:grid-cols-2 lg:grid-cols-4 mt-10">
             {interests.map((item, index) => {
               const Icon = item.icon;
 
@@ -137,7 +137,7 @@ export default async function AboutPage() {
                     className="text-(--accent)"
                   />
 
-                  <h3 className="font-semibold mt-5">{item.title}</h3>
+                  <h3 className="mt-5 font-semibold">{item.title}</h3>
                 </div>
               );
             })}
@@ -147,10 +147,10 @@ export default async function AboutPage() {
 
       {/* Philosophy */}
       <section className="border-t border-(--foreground)/10">
-        <div className="max-w-6xl mx-auto px-6 py-24 text-center">
+        <div className="mx-auto px-6 py-24 max-w-6xl text-center">
           <Lightbulb size={32} className="mx-auto text-(--accent)" />
 
-          <h2 className="text-3xl md:text-5xl font-bold mt-7">
+          <h2 className="mt-7 font-bold text-3xl md:text-5xl">
             {t("philosophy.title")}
           </h2>
 

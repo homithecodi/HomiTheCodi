@@ -42,10 +42,10 @@ export function BackToTop() {
         bg-(--accent) text-white
         shadow-lg shadow-black/10
         hover:-translate-y-1 hover:opacity-90
-        transition-all duration-200
+        transition-all duration-200 cursor-pointer
       "
     >
-      <ArrowUp size={21} />
+      <ArrowUp size={28} strokeWidth={4} />
     </button>
   );
 }
