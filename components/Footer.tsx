@@ -4,6 +4,7 @@ import { BackToTop } from "./BackToTop";
 import { Link } from "@/i18n/navigation";
 import Logo from "./Logo";
 import NavLink from "./NavLink";
+import Clock from "./Clock";
 
 export default async function Footer() {
   const t = await getTranslations("Footer");
@@ -24,12 +25,16 @@ export default async function Footer() {
         {/* Main footer */}
         <div className="gap-12 grid grid-cols-1 md:grid-cols-3">
           {/* Brand */}
-          <div className="space-y-4">
+          <div className="flex flex-col justify-between items-center gap-4">
+            {/* Logo Here */}
             <Logo />
 
-            <p className="text-sm text-(--foreground)/60 leading-relaxed max-w-xs">
+            <p className="text-sm text-(--foreground)/60 text-center max-w-xs">
               {t("description")}
             </p>
+
+            {/* Clock Here */}
+            <Clock showSeconds={true} initialMode={"analog"} />
           </div>
 
           {/* Navigation */}
