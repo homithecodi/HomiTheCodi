@@ -17,7 +17,7 @@ type ProjectCardProps = {
   gradient?: string;
   newtab?: boolean;
 
-  link: string;
+  linkToOpen: string;
 };
 
 export default async function ProjectCard({
@@ -29,14 +29,14 @@ export default async function ProjectCard({
   imageAlt,
   gradient = "linear-gradient(135deg, #3979e8, #16a9c5)",
   newtab = false,
-  link,
+  linkToOpen,
 }: ProjectCardProps) {
   const t = await getTranslations("ProjectCard");
 
   return (
     <article className="group bg-white dark:bg-white/[0.03] hover:shadow-black/5 hover:shadow-xl border border-black/5 dark:border-white/10 rounded-2xl overflow-hidden transition-all hover:-translate-y-1 duration-300">
       <Link
-        href={link}
+        href={linkToOpen}
         target={newtab ? "_blank" : "_self"}
         rel="noopener noreferrer"
         className="block"

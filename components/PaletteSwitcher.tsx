@@ -53,11 +53,7 @@ export default function PaletteSwitcher() {
         onClick={() => setIsOpen(!isOpen)}
         aria-label="Choose theme color"
         aria-expanded={isOpen}
-        className="flex h-10 w-10 items-center justify-center rounded-lg
-                text-gray-800 transition
-                   hover:bg-gray-200
-                   dark:bg-gray-800 dark:text-white
-                   "
+        className="flex justify-center items-center hover:bg-gray-200 dark:bg-gray-800 rounded-lg w-10 h-10 text-gray-800 dark:text-white transition cursor-pointer"
         style={{ backgroundColor: "var(--accent)" }}
       >
         <Palette size={20} />
@@ -65,11 +61,7 @@ export default function PaletteSwitcher() {
 
       {/* Color options */}
       {isOpen && (
-        <div
-          className="absolute right-0 top-12 z-50 flex items-center gap-2
-                     rounded-xl border border-gray-200 bg-white p-3 shadow-lg
-                     dark:border-gray-700 dark:bg-gray-900"
-        >
+        <div className="top-12 right-0 z-50 absolute flex items-center gap-2 bg-white dark:bg-gray-900 shadow-lg p-3 border border-gray-200 dark:border-gray-700 rounded-xl">
           {palettes.map((palette) => (
             <button
               key={palette.value}
@@ -77,7 +69,7 @@ export default function PaletteSwitcher() {
               title={palette.name}
               aria-label={`Select ${palette.name} palette`}
               aria-pressed={selectedPalette === palette.value}
-              className={`h-7 w-7 rounded-full border-2 transition
+              className={`h-7 w-7 rounded-full border-2 transition cursor-pointer
                 hover:scale-110 ${
                   selectedPalette === palette.value
                     ? "border-gray-900 dark:border-white scale-110"
@@ -90,24 +82,4 @@ export default function PaletteSwitcher() {
       )}
     </div>
   );
-
-  //   return (
-  //     <div className="flex items-center gap-3">
-  //       {palettes.map((palette) => (
-  //         <button
-  //           key={palette.value}
-  //           onClick={() => changePalette(palette.value)}
-  //           title={palette.name}
-  //           aria-label={`Select ${palette.name} palette`}
-  //           aria-pressed={selectedPalette === palette.value}
-  //           className={`h-8 w-8 rounded-full border-2 transition-transform hover:scale-110 ${
-  //             selectedPalette === palette.value
-  //               ? "border-gray-900 dark:border-white scale-110"
-  //               : "border-transparent"
-  //           }`}
-  //           style={{ backgroundColor: palette.color }}
-  //         />
-  //       ))}
-  //     </div>
-  //   );
 }

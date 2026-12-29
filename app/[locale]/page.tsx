@@ -152,7 +152,7 @@ export default async function HomePage() {
               description={t("projects.project1.description")}
               gradient="linear-gradient(135deg, #3979e8, #16a9c5)"
               newtab={false}
-              link="/projects"
+              linkToOpen="/projects"
             />
             <ProjectCard
               category={t("projects.project2.category")}
@@ -162,7 +162,7 @@ export default async function HomePage() {
               imageSrc={"/images/projects/project_2048.jpg"}
               imageAlt={"Next2048 cover image"}
               newtab={true}
-              link="https://homithecodi.github.io/next2048/"
+              linkToOpen="https://homithecodi.github.io/next2048/"
             />
           </div>
         </div>
