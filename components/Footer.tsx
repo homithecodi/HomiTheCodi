@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { BackToTop } from "./BackToTop";
 import { Link } from "@/i18n/navigation";
 import Logo from "./Logo";
+import NavLink from "./NavLink";
 
 export default async function Footer() {
   const t = await getTranslations("Footer");
@@ -38,12 +39,7 @@ export default async function Footer() {
             <ul className="space-y-3">
               {navigation.map((item) => (
                 <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    className="text-[var(--foreground)]/60 hover:text-[var(--accent)] text-sm transition-colors"
-                  >
-                    {item.label}
-                  </Link>
+                  <NavLink linkToOpen={item.href} label={item.label} />
                 </li>
               ))}
             </ul>
