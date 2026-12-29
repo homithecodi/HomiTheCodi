@@ -53,7 +53,7 @@
       "button": "Get to know me",
       "educationTitle": "Academic background",
       "educationField": "Computer Networks",
-      "degree": "PhD in Computer Engineering",
+      "degree": "PhD Candidate in Computer Engineering",
       "status": "Currently pursuing"
     },
     "expertise": {
@@ -138,5 +138,9 @@
     "contactButton": "Let's connect",
     "copyright": "All rights reserved.",
     "madeWith": "Designed & built with curiosity."
+  },
+  "Clock": {
+    "analog": "Switch to Analog clock",
+    "digital": "Switch to Digital clock"
   }
 }
