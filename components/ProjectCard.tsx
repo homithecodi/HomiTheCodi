@@ -44,17 +44,14 @@ export default async function ProjectCard({
         {/* Project visual */}
         <div className="relative aspect-[16/10] overflow-hidden">
           {imageSrc ? (
-            <div
-              // className="absolute inset-0 group-hover:scale-105 transition-transform duration-500"
-              className="object-cover"
-            >
-              <Image
-                className="object-cover group-hover:scale-105 transition duration-500"
-                src={imageSrc}
-                alt={`${imageAlt}`}
-                fill
-              />
-            </div>
+            <Image
+              className="object-cover group-hover:scale-105 transition duration-500"
+              src={imageSrc}
+              alt={`${imageAlt}`}
+              fill
+              placeholder="blur"
+              blurDataURL="..."
+            />
           ) : (
             <div
               className="flex justify-center items-center w-full h-full"

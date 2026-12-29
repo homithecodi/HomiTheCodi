@@ -4,10 +4,15 @@ export default function Logo() {
   return (
     <Link
       href="/"
-      className="text-2xl font-bold cursor-pointer text-(--accent) hover:text-black dark:hover:text-white hover:**:text-(--accent) dark:hover:**:text-(--accent) transition duration-300 "
+      className="group text-2xl font-bold cursor-pointer
+      text-(--accent) hover:text-black dark:hover:text-white
+      transition duration-300"
     >
       Homi
-      <span className="text-black dark:text-white transition duration-300">
+      <span
+        className="text-black dark:text-white transition duration-300
+        group-hover:text-(--accent)"
+      >
         TheCodi
       </span>
     </Link>
