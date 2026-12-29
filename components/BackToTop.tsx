@@ -36,7 +36,7 @@ export function BackToTop() {
       aria-label="Back to top"
       title="Back to top"
       className="
-        fixed bottom-6 right-6 z-50
+        fixed bottom-6 right-6 z-50 border-2 border-white
         w-12 h-12 rounded-xl
         flex items-center justify-center
         bg-(--accent) text-white
