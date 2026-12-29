@@ -5,10 +5,10 @@ export default function NotFound() {
   const t = useTranslations("NotFoundPage");
 
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center text-center px-6">
+    <main className="flex flex-col justify-center items-center px-6 min-h-screen text-center">
       <h1 className="text-8xl font-bold text-(--accent)">404</h1>
 
-      <h2 className="text-2xl font-semibold mt-6">{t("title")}</h2>
+      <h2 className="mt-6 font-semibold text-2xl">{t("title")}</h2>
 
       <p className="mt-3 text-gray-500">{t("description")}</p>
 

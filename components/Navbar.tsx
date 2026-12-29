@@ -9,7 +9,7 @@ export default async function Navbar() {
   const t = await getTranslations("Navbar");
 
   const navigation = [
-    { label: t("home"), href: "/" },
+    // { label: t("home"), href: "/" },
     { label: t("projects"), href: "/projects" },
     { label: t("skills"), href: "/skills" },
     { label: t("resume"), href: "/resume" },
