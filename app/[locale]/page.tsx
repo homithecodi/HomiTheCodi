@@ -8,9 +8,10 @@ import {
   Gamepad2,
   Network,
   Brain,
-  Sparkles,
 } from "lucide-react";
-import ProjectCard from "@/components/ProjectCard";
+import ProjectCard from "@/components/projects/ProjectCard";
+import AbstractVisual from "@/components/AbstractVisual";
+import Interest from "@/components/Interest";
 
 export const metadata: Metadata = {
   title: {
@@ -85,35 +86,7 @@ export default async function HomePage() {
           </div>
 
           {/* Abstract visual */}
-          <div className="relative flex justify-center items-center min-h-[360px]">
-            <div className="absolute bg-(--accent)/10 blur-3xl rounded-full w-72 md:w-96 h-72 md:h-96" />
-
-            <div className="relative w-64 md:w-80 h-64 md:h-80">
-              <div className="absolute inset-0 bg-linear-to-br from-(--accent) to-(--accent)/10 shadow-2xl rounded-[35%] rotate-12" />
-
-              <div className="absolute inset-8 bg-white/10 backdrop-blur-md border border-white/40 rounded-[30%] -rotate-12" />
-
-              <div className="absolute inset-0 flex justify-center items-center">
-                <Code2 size={100} strokeWidth={2} className="text-white" />
-              </div>
-
-              <div className="-top-5 -right-5 absolute flex justify-center items-center bg-(--background) shadow-xl border border-(--foreground)/10 rounded-2xl w-16 h-16 rotate-12">
-                <Sparkles
-                  size={28}
-                  strokeWidth={2}
-                  className="text-(--accent)"
-                />
-              </div>
-
-              <div className="-bottom-5 -left-5 absolute flex justify-center items-center bg-(--background) shadow-xl border border-(--foreground)/10 rounded-2xl w-16 h-16 -rotate-12">
-                <Gamepad2
-                  size={28}
-                  strokeWidth={2}
-                  className="text-(--accent)"
-                />
-              </div>
-            </div>
-          </div>
+          <AbstractVisual />
         </div>
       </section>
 
@@ -154,7 +127,7 @@ export default async function HomePage() {
               newtab={false}
               linkToOpen="/projects"
             /> */}
-            <ProjectCard
+            {/* <ProjectCard
               category={t("projects.project1.category")}
               name={t("projects.project1.title")}
               year={t("projects.project1.year")}
@@ -173,7 +146,7 @@ export default async function HomePage() {
               imageAlt="Next2048 cover image"
               newtab={true}
               linkToOpen="https://homithecodi.github.io/next2048/"
-            />
+            /> */}
           </div>
         </div>
       </section>
@@ -244,20 +217,9 @@ export default async function HomePage() {
 
           <div className="gap-4 grid grid-cols-2 lg:grid-cols-4 mt-12">
             {interests.map((item, index) => {
-              const Icon = item.icon;
-
               return (
-                <div
-                  key={index}
-                  className="p-6 border border-(--foreground)/10 hover:border-(--accent)/50 rounded-2xl transition-all hover:-translate-y-1 duration-300"
-                >
-                  <Icon
-                    size={32}
-                    strokeWidth={1.5}
-                    className="text-(--accent)"
-                  />
-
-                  <h3 className="mt-5 font-semibold">{item.title}</h3>
+                <div key={index}>
+                  <Interest icon={item.icon} title={item.title} />
                 </div>
               );
             })}

@@ -9,6 +9,7 @@ import {
   Lightbulb,
   ArrowDown,
 } from "lucide-react";
+import Interest from "@/components/Interest";
 
 export const metadata: Metadata = {
   title: "About",
@@ -124,20 +125,9 @@ export default async function AboutPage() {
 
           <div className="gap-4 grid sm:grid-cols-2 lg:grid-cols-4 mt-10">
             {interests.map((item, index) => {
-              const Icon = item.icon;
-
               return (
-                <div
-                  key={index}
-                  className="rounded-2xl border border-(--foreground)/10 p-6 hover:border-(--accent)/50 hover:-translate-y-1 transition-all duration-300"
-                >
-                  <Icon
-                    size={30}
-                    strokeWidth={1.5}
-                    className="text-(--accent)"
-                  />
-
-                  <h3 className="mt-5 font-semibold">{item.title}</h3>
+                <div key={index}>
+                  <Interest icon={item.icon} title={item.title} />
                 </div>
               );
             })}
