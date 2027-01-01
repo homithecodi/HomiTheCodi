@@ -47,21 +47,20 @@ export default function PaletteSwitcher() {
   }
 
   return (
-    <div className="relative">
+    <div className="relative flex justify-center items-center">
       {/* Toggle button */}
       <button
         onClick={() => setIsOpen(!isOpen)}
         aria-label="Choose theme color"
         aria-expanded={isOpen}
-        className="flex justify-center items-center hover:bg-gray-200 dark:bg-gray-800 rounded-lg w-10 h-10 text-gray-800 dark:text-white transition cursor-pointer"
-        style={{ backgroundColor: "var(--accent)" }}
+        className="flex justify-center items-center rounded-lg w-10 h-10 text-white transition cursor-pointer bg-(--accent) hover:opacity-80"
       >
         <Palette size={20} />
       </button>
 
       {/* Color options */}
       {isOpen && (
-        <div className="top-12 right-0 z-50 absolute flex items-center gap-2 bg-white dark:bg-gray-900 shadow-lg p-3 border border-gray-200 dark:border-gray-700 rounded-xl">
+        <div className="top-12 z-50 absolute flex justify-center items-center gap-2 bg-white dark:bg-gray-900 shadow-lg p-3 border border-gray-200 dark:border-gray-700 rounded-xl">
           {palettes.map((palette) => (
             <button
               key={palette.value}

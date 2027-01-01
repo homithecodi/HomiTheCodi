@@ -25,16 +25,13 @@ export default async function Footer() {
         {/* Main footer */}
         <div className="gap-12 grid grid-cols-1 md:grid-cols-3">
           {/* Brand */}
-          <div className="flex flex-col justify-between items-center gap-4">
+          <div className="flex flex-col justify-start items-start gap-4">
             {/* Logo Here */}
             <Logo />
 
-            <p className="text-sm text-(--foreground)/60 text-center max-w-xs">
+            <p className="text-sm text-(--foreground)/60 max-w-xs">
               {t("description")}
             </p>
-
-            {/* Clock Here */}
-            <Clock showSeconds={true} initialMode={"analog"} />
           </div>
 
           {/* Navigation */}
@@ -74,6 +71,15 @@ export default async function Footer() {
           <p className="text-xs text-(--foreground)/50">
             © {year} HomiTheCodi. {t("copyright")}
           </p>
+
+          {/* Clock Here */}
+          <Clock
+            showSeconds={false}
+            initialMode={"digital"}
+            showSwitch={false}
+            digitalFontSize={20}
+            digitalShowDate={false}
+          />
 
           <p className="text-xs text-(--foreground)/50">{t("madeWith")}</p>
         </div>
