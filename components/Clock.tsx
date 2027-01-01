@@ -8,12 +8,18 @@ type ClockMode = "analog" | "digital";
 
 type ClockProps = {
   showSeconds?: boolean;
+  showSwitch?: boolean;
+  digitalShowDate?: boolean;
   initialMode?: ClockMode;
+  digitalFontSize?: number;
 };
 
 export default function Clock({
   showSeconds = true,
+  showSwitch = true,
+  digitalShowDate = true,
   initialMode = "digital",
+  digitalFontSize = 48,
 }: ClockProps) {
   const t = useTranslations("Clock");
 
@@ -54,24 +60,30 @@ export default function Clock({
       {/* Digital clock */}
       {mode === "digital" ? (
         <div dir="ltr" className="text-center">
-          <div className="flex justify-center items-center font-mono font-semibold text-gray-900 dark:text-white text-4xl sm:text-5xl tracking-wider">
+          <div
+            className="flex justify-center items-center font-mono font-semibold text-gray-900 dark:text-white tracking-wider"
+            style={{ fontSize: `${digitalFontSize}px` }}
+          >
             <span>{format(hours)}</span>
 
-            <span className="text-[var(--accent)]">:</span>
+            <span className="text-(--accent)">:</span>
 
             <span>{format(minutes)}</span>
 
             {showSeconds && (
               <>
-                <span className="text-[var(--accent)]">:</span>
+                <span className="text-(--accent)">:</span>
                 <span>{format(seconds)}</span>
               </>
             )}
           </div>
 
-          <p className="mt-2 text-gray-500 dark:text-gray-400 text-sm">
-            {date}
-          </p>
+          {/* Digital Date */}
+          {digitalShowDate && (
+            <p className="mt-2 text-gray-500 dark:text-gray-400 text-sm">
+              {date}
+            </p>
+          )}
         </div>
       ) : (
         /* Analog clock */
@@ -108,37 +120,38 @@ export default function Clock({
 
           {showSeconds && (
             <div
-              className="absolute bg-[var(--accent)] rounded-full w-0.5 h-[72px] origin-bottom"
+              className="absolute bg-(--accent) rounded-full w-0.5 h-[72px] origin-bottom"
               style={{
                 transform: `translateY(-50%) rotate(${secondAngle}deg)`,
               }}
             />
           )}
 
-          <div className="z-10 absolute bg-[var(--accent)] rounded-full w-3 h-3" />
+          <div className="z-10 absolute bg-(--accent) rounded-full w-3 h-3" />
         </div>
       )}
-
       {/* Mode switch */}
-      <button
-        type="button"
-        onClick={() =>
-          setMode((current) => (current === "digital" ? "analog" : "digital"))
-        }
-        className="flex items-center gap-2 px-4 py-2 border border-gray-200 hover:border-[var(--accent)] dark:border-white/10 rounded-xl font-medium text-gray-600 hover:text-[var(--accent)] dark:text-gray-300 text-sm transition-all cursor-pointer"
-      >
-        {mode === "digital" ? (
-          <>
-            <Clock3 size={16} />
-            {t("analog")}
-          </>
-        ) : (
-          <>
-            <Monitor size={16} />
-            {t("digital")}
-          </>
-        )}
-      </button>
+      {showSwitch && (
+        <button
+          type="button"
+          onClick={() =>
+            setMode((current) => (current === "digital" ? "analog" : "digital"))
+          }
+          className="flex items-center gap-2 px-4 py-2 border border-gray-200 hover:border-(--accent) dark:border-white/10 rounded-xl font-medium text-gray-600 hover:text-(--accent) dark:text-gray-300 text-sm transition-all cursor-pointer"
+        >
+          {mode === "digital" ? (
+            <>
+              <Clock3 size={16} />
+              {t("analog")}
+            </>
+          ) : (
+            <>
+              <Monitor size={16} />
+              {t("digital")}
+            </>
+          )}
+        </button>
+      )}
     </div>
   );
 }
