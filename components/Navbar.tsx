@@ -18,7 +18,7 @@ export default async function Navbar() {
   ];
 
   return (
-    <nav className="flex items-center justify-between bg-white px-8 py-4 text-gray-900 dark:bg-gray-950 dark:text-white border-b-4 border-b-(--accent)">
+    <nav className="flex items-center justify-between  px-8 py-4 text-gray-900  dark:text-white border-b-4 border-b-(--accent)">
       <Logo />
 
       <div className="flex justify-center items-center gap-4">
