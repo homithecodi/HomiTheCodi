@@ -1,4 +1,22 @@
 {
+  "ProjectData": {
+    "project1": {
+      "title": "Music Cherry",
+      "description": "Your music, your vibe. A sleek and interactive music player built with Next.js, designed to make every listening session a little more enjoyable!",
+      "year": "2026"
+    },
+    "project2": {
+      "title": "Next 2048",
+      "description": "A modern twist on the classic 2048 puzzle, built with Next.js. Slide, merge, strategize, and challenge yourself to reach the ultimate tile!",
+      "year": "2026"
+    },
+    "project3": {
+      "title": "Test",
+      "description": "A test just to test the test",
+      "year": "1999"
+    }
+  },
+
   "LightDark": {
     "light": "Light Mode",
     "dark": "Dark Mode"
@@ -32,19 +50,7 @@
       "eyebrow": "Selected work",
       "title": "Things I've been building.",
       "description": "A collection of software projects and interactive experiences I've worked on.",
-      "viewAll": "View all projects",
-      "project1": {
-        "category": "software",
-        "title": "Music Cherry",
-        "year": "2026",
-        "description": "Your music, your vibe. A sleek and interactive music player built with Next.js, designed to make every listening session a little more enjoyable!"
-      },
-      "project2": {
-        "category": "game",
-        "title": "Next 2048",
-        "year": "2026",
-        "description": "A modern twist on the classic 2048 puzzle, built with Next.js. Slide, merge, strategize, and challenge yourself to reach the ultimate tile!"
-      }
+      "viewAll": "View all projects"
     },
     "about": {
       "eyebrow": "A little introduction",
@@ -72,16 +78,39 @@
     }
   },
 
-  "Projects": {
-    "title": "My Projects",
-    "description": "Here is the list of my projects"
+  "ProjectsPage": {
+    "eyebrow": "MY WORK",
+    "title": "Projects & Creations",
+    "description": "A collection of applications, games, experiments, and ideas I've brought to life through code.",
+    "featured": "Featured Project",
+    "viewProject": "Explore Project",
+    "collectionTitle": "Explore My Work",
+    "collectionDescription": "Browse through my projects and discover what I've been building.",
+    "search": "Search projects...",
+    "all": "All",
+    "games": "Game Development",
+    "software": "Software Development",
+    "clear": "Clear filters",
+    "empty": "No projects found. Try adjusting your filters.",
+    "statuses": {
+      "completed": "Completed",
+      "in-development": "In Development",
+      "experimental": "Experimental",
+      "archived": "Archived"
+    }
   },
 
   "ProjectCard": {
     "click": "Click to Open",
     "categories": {
-      "game": "Game Development",
-      "software": "Software Development"
+      "game": "Game",
+      "software": "Application"
+    },
+    "statuses": {
+      "completed": "Completed",
+      "in-development": "In Development",
+      "experimental": "Experimental",
+      "archived": "Archived"
     }
   },
 

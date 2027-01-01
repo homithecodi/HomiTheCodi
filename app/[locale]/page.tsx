@@ -9,9 +9,9 @@ import {
   Network,
   Brain,
 } from "lucide-react";
-import ProjectCard from "@/components/projects/ProjectCard";
 import AbstractVisual from "@/components/AbstractVisual";
 import Interest from "@/components/Interest";
+import SelectedWorks from "@/components/SelectedWorks";
 
 export const metadata: Metadata = {
   title: {
@@ -92,7 +92,7 @@ export default async function HomePage() {
 
       {/* FEATURED PROJECTS */}
       <section className="border-(--foreground)/10 border-t">
-        <div className="mx-auto px-6 py-24 max-w-6xl">
+        <div className="mx-auto px-6 py-16 max-w-6xl">
           <div className="flex flex-wrap justify-between items-end gap-6">
             <div>
               <p className="font-semibold text-(--accent) text-sm uppercase tracking-widest">
@@ -117,37 +117,7 @@ export default async function HomePage() {
             </Link>
           </div>
 
-          <div className="gap-6 grid md:grid-cols-2 mt-12">
-            {/* <ProjectCard
-              category={t("projects.project1.category")}
-              name={t("projects.project1.title")}
-              year={t("projects.project1.year")}
-              description={t("projects.project1.description")}
-              gradient="linear-gradient(135deg, #3979e8, #16a9c5)"
-              newtab={false}
-              linkToOpen="/projects"
-            /> */}
-            {/* <ProjectCard
-              category={t("projects.project1.category")}
-              name={t("projects.project1.title")}
-              year={t("projects.project1.year")}
-              description={t("projects.project1.description")}
-              imageSrc={"/images/projects/project_music_cherry.png"}
-              imageAlt="Music Cherry cover image"
-              newtab={true}
-              linkToOpen="https://homithecodi.github.io/music_cherry/"
-            />
-            <ProjectCard
-              category={t("projects.project2.category")}
-              name={t("projects.project2.title")}
-              year={t("projects.project2.year")}
-              description={t("projects.project2.description")}
-              imageSrc={"/images/projects/project_2048.png"}
-              imageAlt="Next2048 cover image"
-              newtab={true}
-              linkToOpen="https://homithecodi.github.io/next2048/"
-            /> */}
-          </div>
+          <SelectedWorks />
         </div>
       </section>
 
